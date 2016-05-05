@@ -2,7 +2,7 @@
 
 ***
 
-**`LCD Display`**
+## LCD Display
 
 The LCD Display is comprised of the backlight, contrast, and digital bus circuits.
 
@@ -14,18 +14,18 @@ The bus data lines are wired as follows: pin 5 to ground, pin 4 to pin 7 of the 
 
 ***
 
-**`DS1307`**
+## DS1307
 
 The DS1307 Real Time Clock only requires 4 pins. 5V goes to 5V, ground goes to ground, SCL is the i2c clock pin and goes to the SCL pin of the Arduino (green wire), SDA is the i2c data pin and goes to the SDA pin of the Arduino (yellow wire).
 
 ***
 
-**`Push Buttons`**
+## Push Buttons
 
 Push buttons connect a circuit when they are pushed down. Connect a 100 Ohm resistor from +5V to one leg of the button. Between this resistor and the button, connect a wire to pins 3 and 4 respectively of the Arduino (purple wires). Then connect the other leg to ground.
 
 ***
 
-**`LED`**
+## LED
 
 The LED is extremely easy to wire. Connect the anode to pin 2 of the Arduino (orange wire). Connect the cathode to ground.
