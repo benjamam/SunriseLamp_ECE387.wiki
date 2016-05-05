@@ -20,7 +20,7 @@ This is the built in library for interacting with LCD Displays. Some useful func
 
 ***
 
-# Logic
+# Code Logic
 
 Below is the logic of the entire project broken down.
 
@@ -34,3 +34,9 @@ Unlike current time, where I could easily make a call to `now.hour()` or `now.mi
 I decided that I wanted my LED light to begin turning on 15 minutes before the alarm time. There were two cases that I had to consider: 
 * `if((alarmHour == now.hour()) && ((alarmMinute-now.minute()) == 15))` 
 * `else if(((alarmHour-now.hour()) == 1) && ((now.minute()-alarmMinute) == 45))`
+
+### Turning on the LED
+LEDs are not like standard light bulbs that turn on slowly the more voltage that is applied. LEDs require pulse-width modulation (PWM) in order to change brightness levels. By turning on the LED on and off very quickly, you can control the brightness. 
+
+Arduino contains its own method for PWM, using the analogWrite() function with an integer from 0-255. However, I found that this function gave me inconsistent results and did not offer as much control as I would’ve liked in my alarm clock. After searching across the web, I found example code of someone who had written his own PWM  function with 1000 levels of brightness instead of the 255 provided by Arduino. I used the basic idea of this code to write my own PWM function as well that keeps the LED on for 30 min. I made minor modifications to his code in order to turn the LED on more quickly, as his code had the LED turning on slowly for over 40 min. After quite a bit of experimenting, I was able to turn the LED on more quickly so it would reach near-peak brightness at the time of the alarm and keep it on for about 30 minutes. 
+* `void turnOnLED(DateTime now)`
