@@ -28,4 +28,9 @@ Below is the logic of the entire project broken down.
 I wrote a method called `displayCurrentTime(DateTime now)` which prints the current time to the LCD display. I needed to display the current time in many different places of my code, so I thought it would be easier to create a method that would do this. 
 
 ### Displaying and Changing Alarm Time
-Unlike current time, where I could easily make a call to `now.hour()` or `now.minute()`to find current time and then print it onto the LCD display, I needed the alarm time to be easily changeable. I decided to make the alarm hour and minute integers that would be increased or decreased upon button presses. These methods are called `incrementAlarmTime()` and `decrementAlarmTime()`
+Unlike current time, where I could easily make a call to `now.hour()` or `now.minute()`to find current time and then print it onto the LCD display, I needed the alarm time to be easily changeable. I decided to make the alarm hour and minute integers that would be increased or decreased upon button presses. The functions to increment and decrement the alarm time  are called `incrementAlarmTime()` and `decrementAlarmTime()`. They are only called if the corresponding button is pressed.
+
+### Triggering the Alarm
+I decided that I wanted my LED light to begin turning on 15 minutes before the alarm time. There were two cases that I had to consider: 
+* `if((alarmHour == now.hour()) && ((alarmMinute-now.minute()) == 15))` 
+* `else if(((alarmHour-now.hour()) == 1) && ((now.minute()-alarmMinute) == 45))`
