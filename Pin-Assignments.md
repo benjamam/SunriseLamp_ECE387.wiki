@@ -1,4 +1,4 @@
-![](https://github.com/benjamam/SunriseLamp_ECE387/blob/master/PhotosForWiki/SunriseClock.jpg)
+![](https://github.com/benjamam/SunriseLamp_ECE387/blob/master/PhotosForWiki/SunriseClock_bb.jpg)
 
 **`LCD Display`**
 
