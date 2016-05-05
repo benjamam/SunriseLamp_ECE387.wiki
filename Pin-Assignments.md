@@ -17,3 +17,8 @@ The bus data lines are wired as follows: pin 5 to ground, pin 4 to pin 7 of the 
 **`DS1307`**
 
 The DS1307 Real Time Clock only requires 4 pins. 5V goes to 5V, ground goes to ground, SCL is the i2c clock pin and goes to the SCL pin of the Arduino (green wire), SDA is the i2c data pin and goes to the SDA pin of the Arduino (yellow wire).
+
+***
+
+**`Push Buttons`**
+
