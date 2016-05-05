@@ -1,1 +1,1 @@
-`**LCD Display Pinouts**`
+**`LCD Display Pinout`**
