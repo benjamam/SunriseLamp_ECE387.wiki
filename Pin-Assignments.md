@@ -1,5 +1,7 @@
 ![](https://github.com/benjamam/SunriseLamp_ECE387/blob/master/PhotosForWiki/SunriseClock_bb.jpg)
 
+***
+
 **`LCD Display`**
 
 The LCD Display is comprised of the backlight, contrast, and digital bus circuits.
@@ -9,6 +11,8 @@ The backlight circuit is wired as follows: pin 16 to ground and pin 15 to +5V.
 The contrast circuit is wired as follows: one side of the potentiometer to +5V, the other side of the potentiometer to ground, the middle of the potentiometer to pin 3, pin 1 to ground, pin 2 to +5V.
 
 The bus data lines are wired as follows: pin 5 to ground, pin 4 to pin 7 of the Arduino (brown wire), pin 6 to pin 8 of the Arduino (white wire), pin 14 to pin 12 of the Arduino (orange wire), pin 13 to pin 11 of the Arduino (yellow wire), pin 12 to pin 10 of the Arduino (green wire), and pin 11 to pin 9 of the Arduino (blue wire).
+
+***
 
 **`DS1307`**
 
