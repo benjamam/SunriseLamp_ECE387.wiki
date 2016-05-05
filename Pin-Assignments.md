@@ -22,3 +22,4 @@ The DS1307 Real Time Clock only requires 4 pins. 5V goes to 5V, ground goes to g
 
 **`Push Buttons`**
 
+Push buttons connect a circuit when they are pushed down. Connect a 100 Ohm resistor from +5V to one leg of the button. Between this resistor and the button, connect a wire to pins 3 and 4 respectively of the Arduino (purple wires). Then connect the other leg to ground.
