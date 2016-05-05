@@ -1,4 +1,5 @@
 BrightMornings was designed using the following components:
+
 •	Arduino Zero
  ![](http://tecnoargchu.com.ar/local/wp-content/uploads/2014/05/arduino-zero-front.jpg)
 
