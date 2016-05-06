@@ -12,7 +12,7 @@ This is the built in library for interacting with LCD Displays. Some useful func
 
 ## RTClib
 * 	`RTC_DS1307 rtc;` - initializes a real time clock
-* 	`DateTime now = rtc.now()` – updates the rtc to the current time and date
+* 	`DateTime now = rtc.now()` – creates DateTime object set to the current time and date
 * 	`rtc.adjust(DateTime(F(__DATE__), F(__TIME__)))` – sets rtc time to current time and date to begin the sketch
 * 	`now.hour()` – returns real time hour
 * 	`now.minute()` – returns real time minute
