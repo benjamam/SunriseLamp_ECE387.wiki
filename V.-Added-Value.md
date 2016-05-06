@@ -10,4 +10,4 @@ I wrote the logic for the alarm clock.
 
 I created my own PWM delay array `int delays[64]` and modified `int sunrisespeed` in order to provide the exact specifications I wanted for my LED.
 
-I created a header filed called `AlarmClock.h` that contains definitions for pins that I used for the push buttons and LED.
+I created a header filed called `AlarmClock.h` that contains definitions for pins that I used for the push buttons and LED as well as constants.
